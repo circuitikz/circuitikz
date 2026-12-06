@@ -3,7 +3,7 @@ The major changes among the different CircuiTikZ versions are listed here. See <
 
 * Version 1.8.8 (unreleased)
 
-    Version bump
+    - Fix the `ootrans size` directive to avoid symbols overlap, [thanks to user  Fraggg-333 on GitHub](https://github.com/circuitikz/circuitikz/issues/961)
 
 * Version 1.8.7 (2026-09-12)
 
